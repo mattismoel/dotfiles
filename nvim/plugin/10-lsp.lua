@@ -6,7 +6,6 @@ vim.pack.add({
 })
 
 local servers = {
-  vtsls = {},
   svelte = {},
   html = {},
   lua_ls = {},
@@ -46,5 +45,6 @@ local wk = require("which-key")
 vim.diagnostic.config({ virtual_text = true })
 
 wk.add({
-  { "<leader>rn", function() vim.lsp.buf.rename() end, desc = "[R]e[n]ame" }
+  { "<leader>rn", function() vim.lsp.buf.rename() end,      desc = "[R]e[n]ame" },
+  { "<leader>ca", function() vim.lsp.buf.code_action() end, desc = "[C]ode [A]ction" }
 })

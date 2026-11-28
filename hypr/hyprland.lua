@@ -74,6 +74,7 @@ hl.config({
     new_status = "master",
   },
   misc = {
+    middle_click_paste = false,
     animate_manual_resizes = true,
   },
 })
